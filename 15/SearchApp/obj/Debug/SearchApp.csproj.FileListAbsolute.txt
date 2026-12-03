@@ -1,0 +1,6 @@
+C:\Users\Максим\source\repos\ConsoleApp2\SearchApp\bin\Debug\SearchApp.exe
+C:\Users\Максим\source\repos\ConsoleApp2\SearchApp\bin\Debug\SearchApp.pdb
+C:\Users\Максим\source\repos\ConsoleApp2\SearchApp\obj\Debug\SearchApp.csproj.AssemblyReference.cache
+C:\Users\Максим\source\repos\ConsoleApp2\SearchApp\obj\Debug\SearchApp.csproj.CoreCompileInputs.cache
+C:\Users\Максим\source\repos\ConsoleApp2\SearchApp\obj\Debug\SearchApp.exe
+C:\Users\Максим\source\repos\ConsoleApp2\SearchApp\obj\Debug\SearchApp.pdb
