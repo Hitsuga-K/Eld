@@ -1,0 +1,6 @@
+C:\Users\Максим\source\repos\ConsoleApp2\MessageServer\bin\Debug\MessageServer.exe
+C:\Users\Максим\source\repos\ConsoleApp2\MessageServer\bin\Debug\MessageServer.pdb
+C:\Users\Максим\source\repos\ConsoleApp2\MessageServer\obj\Debug\MessageServer.csproj.AssemblyReference.cache
+C:\Users\Максим\source\repos\ConsoleApp2\MessageServer\obj\Debug\MessageServer.csproj.CoreCompileInputs.cache
+C:\Users\Максим\source\repos\ConsoleApp2\MessageServer\obj\Debug\MessageServer.exe
+C:\Users\Максим\source\repos\ConsoleApp2\MessageServer\obj\Debug\MessageServer.pdb

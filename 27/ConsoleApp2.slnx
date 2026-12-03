@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="a973ce88-c0c0-4552-8435-a4bc9b51127d" />
+  <Project Path="ConsoleApp2/ConsoleApp2.csproj" Id="e8ee0546-2460-4083-b5b4-73932fa80988" />
+  <Project Path="MessageServer/MessageServer.csproj" Id="34f20e14-a6b8-4d4a-8418-a0f2fe2d85b4" />
+  <Project Path="MessageClient/MessageClient.csproj" Id="f182e337-a7b0-44d1-9734-c7e229024df5" />
+</Solution>
