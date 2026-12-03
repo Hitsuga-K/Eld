@@ -1,0 +1,6 @@
+C:\Users\Максим\source\repos\ConsoleApp2\Module5App\bin\Debug\Module5App.exe
+C:\Users\Максим\source\repos\ConsoleApp2\Module5App\bin\Debug\Module5App.pdb
+C:\Users\Максим\source\repos\ConsoleApp2\Module5App\obj\Debug\Module5App.csproj.AssemblyReference.cache
+C:\Users\Максим\source\repos\ConsoleApp2\Module5App\obj\Debug\Module5App.csproj.CoreCompileInputs.cache
+C:\Users\Максим\source\repos\ConsoleApp2\Module5App\obj\Debug\Module5App.exe
+C:\Users\Максим\source\repos\ConsoleApp2\Module5App\obj\Debug\Module5App.pdb
